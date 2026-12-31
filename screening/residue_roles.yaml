@@ -1,0 +1,74 @@
+schema: modified_peptide_residue_roles
+version: 1.1.1
+formal_charge_pH: 7.4
+residue_length_definition: amino_acid_residues_only
+
+defaults:
+  role: OTH
+  formal_charge_at_pH7_4: 0
+  n_aromatic_rings: 0
+  is_terminal: false
+  lipid_chain_carbons: 0
+  large_hydrophobic_anchor: false
+  conformationally_constrained: false
+  hydrophobic: false
+  d_residue: false
+  backbone_stereochemistry: L
+  alpha_carbon_substituted: false
+  n_terminal_aminopeptidase_shielding: false
+  c_terminal_carboxypeptidase_shielding: false
+  trypsin_p1_compatibility: none
+  chymotrypsin_p1_compatibility: none
+
+residues:
+  "A": {hydrophobic: true}
+  "C": {}
+  "D": {formal_charge_at_pH7_4: -1}
+  "E": {formal_charge_at_pH7_4: -1}
+  "F": {role: ARO, n_aromatic_rings: 1, hydrophobic: true, chymotrypsin_p1_compatibility: established}
+  "G": {}
+  "H": {role: CAT, n_aromatic_rings: 1}
+  "I": {hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "K": {role: CAT, formal_charge_at_pH7_4: 1, trypsin_p1_compatibility: established}
+  "L": {hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "M": {hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "N": {}
+  "P": {conformationally_constrained: true, hydrophobic: true}
+  "Q": {}
+  "R": {role: CAT, formal_charge_at_pH7_4: 1, trypsin_p1_compatibility: established}
+  "S": {}
+  "T": {}
+  "V": {hydrophobic: true}
+  "W": {role: ARO, n_aromatic_rings: 2, large_hydrophobic_anchor: true, hydrophobic: true, chymotrypsin_p1_compatibility: established}
+  "Y": {role: ARO, n_aromatic_rings: 1, hydrophobic: true, chymotrypsin_p1_compatibility: established}
+  "<1-NAL>": {role: ARO, n_aromatic_rings: 2, large_hydrophobic_anchor: true, hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<2-NAL>": {role: ARO, n_aromatic_rings: 2, large_hydrophobic_anchor: true, hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<4-CF3-PHE>": {role: ARO, n_aromatic_rings: 1, large_hydrophobic_anchor: true, hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<4-CL-PHE>": {role: ARO, n_aromatic_rings: 1, large_hydrophobic_anchor: true, hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<4-F-PHE>": {role: ARO, n_aromatic_rings: 1, hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<ACHC>": {conformationally_constrained: true, hydrophobic: true, backbone_stereochemistry: achiral, alpha_carbon_substituted: true, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<AIB>": {conformationally_constrained: true, hydrophobic: true, backbone_stereochemistry: achiral, alpha_carbon_substituted: true, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<CHA>": {large_hydrophobic_anchor: true, hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<D-1-NAL>": {role: ARO, n_aromatic_rings: 2, large_hydrophobic_anchor: true, hydrophobic: true, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-ARG>": {role: CAT, formal_charge_at_pH7_4: 1, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-CHA>": {large_hydrophobic_anchor: true, hydrophobic: true, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-LEU>": {hydrophobic: true, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-LYS>": {role: CAT, formal_charge_at_pH7_4: 1, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-PHE>": {role: ARO, n_aromatic_rings: 1, hydrophobic: true, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-PRO>": {conformationally_constrained: true, hydrophobic: true, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-TRP>": {role: ARO, n_aromatic_rings: 2, large_hydrophobic_anchor: true, hydrophobic: true, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<D-TYR>": {role: ARO, n_aromatic_rings: 1, hydrophobic: true, d_residue: true, backbone_stereochemistry: D, n_terminal_aminopeptidase_shielding: true, c_terminal_carboxypeptidase_shielding: true}
+  "<DAB>": {role: CAT, formal_charge_at_pH7_4: 1, trypsin_p1_compatibility: possible}
+  "<DAP>": {role: CAT, formal_charge_at_pH7_4: 1, trypsin_p1_compatibility: possible}
+  "<L-BIP>": {role: ARO, n_aromatic_rings: 2, large_hydrophobic_anchor: true, hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<NLE>": {hydrophobic: true, chymotrypsin_p1_compatibility: possible}
+  "<ORN>": {role: CAT, formal_charge_at_pH7_4: 1, trypsin_p1_compatibility: possible}
+
+terminals:
+  "FREE_N": {role: TERM, is_terminal: true, formal_charge_at_pH7_4: 1}
+  "FREE_C": {role: TERM, is_terminal: true, formal_charge_at_pH7_4: -1}
+  "ACETYL": {role: TERM, is_terminal: true}
+  "C8": {role: LIP, is_terminal: true, lipid_chain_carbons: 8, hydrophobic: true}
+  "C10": {role: LIP, is_terminal: true, lipid_chain_carbons: 10, hydrophobic: true}
+  "C12": {role: LIP, is_terminal: true, lipid_chain_carbons: 12, hydrophobic: true}
+  "NH2": {role: TERM, is_terminal: true}

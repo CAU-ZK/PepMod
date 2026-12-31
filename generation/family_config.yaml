@@ -1,0 +1,745 @@
+schema:
+  kind: direct_assembly_family_profiles_v1
+  version: 1.0.0
+natural_role_vocab:
+  CAT:
+  - R
+  - K
+  - H
+  ARO:
+  - W
+  - F
+  - Y
+  HYD:
+  - L
+  - I
+  - V
+  - A
+  - M
+  POL:
+  - S
+  - T
+  - N
+  - Q
+  - G
+  CON:
+  - P
+  connector:
+  - K
+  - R
+  - W
+  - F
+  - Y
+  - L
+  - I
+  - V
+  aliphatic_soft:
+  - A
+  - V
+  - I
+  - L
+  - M
+  - P
+  - C
+  charge_strong:
+  - R
+  - K
+families:
+  famp:
+    abbreviation: FAMP
+    display_name: Fatty Acid-Modified Peptides
+    description: Fatty acid-modified peptide (FAMP) profile with N-terminal C8/C10/C12 lipid-chain sampling.
+    length_range:
+    - 4
+    - 50
+    minimum_net_charge: 1.0
+    ncaa_density_range:
+    - 0.0
+    - 0.9
+    long_length_density_range:
+    - 0.2
+    - 0.5
+    length_band_profiles:
+    - min_length: 4
+      max_length: 10
+      ncaa_density_range:
+      - 0.35
+      - 1.0
+      repeat_bonus: 1.0
+      pattern_weight_multiplier: 1.0
+      extension_unit_roles:
+      - CAT
+      - ARO
+    - min_length: 11
+      max_length: 20
+      ncaa_density_range:
+      - 0.2
+      - 0.55
+      repeat_bonus: 1.0
+      pattern_weight_multiplier: 1.0
+      extension_unit_roles:
+      - CAT
+      - HYD
+      - ARO
+      - POL
+    - min_length: 21
+      max_length: 35
+      ncaa_density_range:
+      - 0.12
+      - 0.35
+      repeat_bonus: 1.0
+      pattern_weight_multiplier: 1.0
+      extension_unit_roles:
+      - CAT
+      - HYD
+      - ARO
+      - POL
+    - min_length: 36
+      max_length: 50
+      ncaa_density_range:
+      - 0.12
+      - 0.35
+      repeat_bonus: 1.0
+      pattern_weight_multiplier: 1.0
+      extension_unit_roles:
+      - CAT
+      - HYD
+      - ARO
+      - POL
+    topology_coverage:
+      cat_cat_aro_aro: 0.35
+      cat_cat_cat_aro_aro: 0.35
+      cat_aro_cat_aro: 0.2
+      aro_cat_cat_aro: 0.1
+    ncaa_weight_scale: 0.5
+    lipidation_required: true
+    n_terminal_mod_bias:
+      C8: 0.4
+      C10: 0.35
+      C12: 0.25
+    role_patterns:
+    - name: cat_cat_aro_aro
+      roles:
+      - CAT
+      - CAT
+      - ARO
+      - ARO
+      weight: 1.0
+    - name: cat_cat_cat_aro_aro
+      roles:
+      - CAT
+      - CAT
+      - CAT
+      - ARO
+      - ARO
+      weight: 1.0
+    - name: cat_aro_cat_aro
+      roles:
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      weight: 1.0
+    - name: cat_cat_aro
+      roles:
+      - CAT
+      - CAT
+      - ARO
+      weight: 1.0
+    - name: cat_cat_aro_aro_aro
+      roles:
+      - CAT
+      - CAT
+      - ARO
+      - ARO
+      - ARO
+      weight: 1.0
+    - name: aro_cat_cat_aro
+      roles:
+      - ARO
+      - CAT
+      - CAT
+      - ARO
+      weight: 1.0
+    role_weight_overrides:
+      CAT:
+        <D-ARG>: 3.0
+        <D-LYS>: 2.6
+        <ORN>: 1.8
+        <DAB>: 1.8
+        <DAP>: 1.4
+        R: 0.8
+        K: 0.8
+        H: 0.2
+      ARO:
+        <4-Cl-PHE>: 3.5
+        <4-CF3-PHE>: 2.2
+        <4-F-PHE>: 1.8
+        <D-TRP>: 1.5
+        <D-PHE>: 0.8
+        W: 1.2
+        F: 0.7
+        Y: 0.5
+        <1-NAL>: 0.8
+        <2-NAL>: 0.8
+        <L-Bip>: 0.6
+        <D-1-Nal>: 0.6
+  bap:
+    abbreviation: BAP
+    display_name: Bulky Aromatic Peptidomimetics
+    description: Lipid-free bulky aromatic peptidomimetics combining naphthyl, halogenated phenyl, cycloaliphatic, and cationic residues.
+    length_range:
+    - 4
+    - 50
+    minimum_net_charge: 1.0
+    ncaa_density_range:
+    - 0.45
+    - 0.8
+    long_length_density_range:
+    - 0.15
+    - 0.3
+    length_band_profiles:
+    - min_length: 4
+      max_length: 10
+      ncaa_density_range:
+      - 0.45
+      - 0.85
+      repeat_bonus: 1.06
+      pattern_weight_multiplier: 1.06
+      extension_unit_roles:
+      - ARO
+      - HYD
+      - CAT
+    - min_length: 11
+      max_length: 20
+      ncaa_density_range:
+      - 0.35
+      - 0.65
+      repeat_bonus: 1.0
+      pattern_weight_multiplier: 0.95
+      extension_unit_roles:
+      - ARO
+      - HYD
+      - CAT
+      connector_roles:
+      - POL
+      connector_interval: 1
+    - min_length: 21
+      max_length: 35
+      ncaa_density_range:
+      - 0.2
+      - 0.45
+      repeat_bonus: 0.95
+      pattern_weight_multiplier: 0.78
+      extension_unit_roles:
+      - ARO
+      - HYD
+      - CAT
+      connector_roles:
+      - POL
+      connector_interval: 1
+    - min_length: 36
+      max_length: 50
+      ncaa_density_range:
+      - 0.2
+      - 0.45
+      repeat_bonus: 0.95
+      pattern_weight_multiplier: 0.78
+      extension_unit_roles:
+      - ARO
+      - HYD
+      - CAT
+      connector_roles:
+      - POL
+      connector_interval: 1
+    ncaa_weight_scale: 1.0
+    lipidation_required: false
+    n_terminal_mod_bias:
+      none: 0.92
+      Acetyl: 0.08
+    role_patterns:
+    - name: aro_cat_cat_aro_cat
+      roles:
+      - ARO
+      - CAT
+      - CAT
+      - ARO
+      - CAT
+      weight: 1.9
+      ncaa_density_range:
+      - 0.75
+      - 0.9
+      role_weight_overrides:
+        ARO:
+          <D-1-Nal>: 11.0
+          <1-NAL>: 2.0
+          <2-NAL>: 1.0
+          <L-Bip>: 1.0
+        CAT:
+          <DAB>: 10.0
+          <D-ARG>: 2.0
+          <ORN>: 1.0
+          K: 0.2
+          R: 0.2
+    - name: aro_hyd_cat_hyd
+      roles:
+      - ARO
+      - HYD
+      - CAT
+      - HYD
+      weight: 2.6
+      ncaa_density_range:
+      - 0.75
+      - 0.9
+      role_weight_overrides:
+        ARO:
+          <D-1-Nal>: 11.0
+          <1-NAL>: 2.0
+          <2-NAL>: 1.0
+        HYD:
+          <CHA>: 9.0
+          <D-CHA>: 2.0
+          L: 0.2
+          I: 0.2
+        CAT:
+          <D-ARG>: 7.0
+          <DAB>: 1.0
+          <ORN>: 1.0
+          R: 0.1
+          K: 0.1
+    - name: aro_cat_aro_cat
+      roles:
+      - ARO
+      - CAT
+      - ARO
+      - CAT
+      weight: 1.5
+    - name: aro_cat_cat_aro
+      roles:
+      - ARO
+      - CAT
+      - CAT
+      - ARO
+      weight: 1.2
+    - name: aro_hyd_cat_hyd_cat
+      roles:
+      - ARO
+      - HYD
+      - CAT
+      - HYD
+      - CAT
+      weight: 0.8
+    - name: aro_cat_hyd_aro_cat
+      roles:
+      - ARO
+      - CAT
+      - HYD
+      - ARO
+      - CAT
+      weight: 0.6
+    - name: aro_hyd_cat_aro
+      roles:
+      - ARO
+      - HYD
+      - CAT
+      - ARO
+      weight: 0.4
+    - name: aro_cat_cat_aro_cat_aro
+      roles:
+      - ARO
+      - CAT
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      weight: 0.3
+    role_weight_overrides:
+      CAT:
+        R: 1.0
+        K: 1.0
+        H: 0.0
+        <DAB>: 8.0
+        <D-ARG>: 6.0
+        <ORN>: 2.5
+        <D-LYS>: 2.0
+        <DAP>: 2.0
+        <D-ORN>: 1.5
+        <D-DAB>: 1.5
+        <HARG>: 1.0
+        <Api>: 0.5
+      ARO:
+        W: 1.5
+        F: 1.0
+        Y: 0.3
+        <D-1-Nal>: 12.0
+        <1-NAL>: 5.0
+        <2-NAL>: 3.0
+        <L-Bip>: 3.0
+        <D-TRP>: 2.0
+        <D-PHE>: 1.5
+        <hPhe>: 1.5
+        <Phg>: 1.0
+        <Tic>: 1.5
+        <Aic>: 1.0
+        <N-Me-Phe>: 1.0
+        <DOPA>: 1.0
+      HYD:
+        L: 1.5
+        I: 1.0
+        V: 0.8
+        A: 0.3
+        M: 0.1
+        <CHA>: 8.0
+        <D-CHA>: 4.0
+        <NLE>: 2.0
+        <Nva>: 1.5
+        <tBuGly>: 1.5
+        <Abu>: 1.0
+        <N-Me-Leu>: 1.0
+  crp:
+    abbreviation: CRP
+    display_name: Constrained Repeat Peptidomimetics
+    description: Lipid-free conformationally restricted peptidomimetics incorporating Aib with aromatic and cationic repeat units.
+    length_range:
+    - 5
+    - 50
+    minimum_net_charge: 1.0
+    ncaa_density_range:
+    - 0.4
+    - 0.8
+    long_length_density_range:
+    - 0.2
+    - 0.35
+    length_band_profiles:
+    - min_length: 5
+      max_length: 10
+      ncaa_density_range:
+      - 0.75
+      - 1.0
+      repeat_bonus: 1.04
+      pattern_weight_multiplier: 1.04
+      extension_unit_roles:
+      - ARO
+      - CAT
+      - CON
+    - min_length: 11
+      max_length: 20
+      ncaa_density_range:
+      - 0.55
+      - 0.8
+      repeat_bonus: 1.0
+      pattern_weight_multiplier: 0.92
+      extension_unit_roles:
+      - ARO
+      - CAT
+      - CON
+    - min_length: 21
+      max_length: 35
+      ncaa_density_range:
+      - 0.35
+      - 0.6
+      repeat_bonus: 0.96
+      pattern_weight_multiplier: 0.78
+      extension_unit_roles:
+      - ARO
+      - CAT
+      - CON
+    - min_length: 36
+      max_length: 50
+      ncaa_density_range:
+      - 0.35
+      - 0.6
+      repeat_bonus: 0.96
+      pattern_weight_multiplier: 0.78
+      extension_unit_roles:
+      - ARO
+      - CAT
+      - CON
+    ncaa_weight_scale: 1.0
+    lipidation_required: false
+    n_terminal_mod_bias:
+      none: 0.9
+      Acetyl: 0.1
+    role_patterns:
+    - name: aro_cat_con_aro_cat_con
+      roles:
+      - ARO
+      - CAT
+      - CON
+      - ARO
+      - CAT
+      - CON
+      weight: 3.4
+      ncaa_density_range:
+      - 0.9
+      - 1.0
+      role_weight_overrides:
+        ARO:
+          <4-Cl-PHE>: 12.0
+          <4-F-PHE>: 1.0
+          <4-CF3-PHE>: 1.0
+          W: 0.2
+        CAT:
+          <D-LYS>: 11.0
+          <D-ARG>: 1.0
+          <ORN>: 1.0
+          K: 0.2
+        CON:
+          <AIB>: 13.0
+          <ACHC>: 0.5
+          P: 0.01
+    - name: aro_cat_con_aro_cat
+      roles:
+      - ARO
+      - CAT
+      - CON
+      - ARO
+      - CAT
+      weight: 2.0
+    - name: cat_con_aro_cat_con_aro
+      roles:
+      - CAT
+      - CON
+      - ARO
+      - CAT
+      - CON
+      - ARO
+      weight: 1.5
+    - name: aro_cat_con_aro_cat_con_aro_cat
+      roles:
+      - ARO
+      - CAT
+      - CON
+      - ARO
+      - CAT
+      - CON
+      - ARO
+      - CAT
+      weight: 1.0
+    - name: con_aro_cat_con_aro_cat
+      roles:
+      - CON
+      - ARO
+      - CAT
+      - CON
+      - ARO
+      - CAT
+      weight: 0.8
+    role_weight_overrides:
+      CAT:
+        R: 0.8
+        K: 0.8
+        H: 0.05
+        <D-LYS>: 9.0
+        <D-ARG>: 3.0
+        <ORN>: 2.0
+        <DAB>: 2.0
+        <DAP>: 1.5
+        <D-ORN>: 1.0
+        <HARG>: 1.0
+        <Api>: 0.5
+      ARO:
+        W: 1.5
+        F: 1.5
+        Y: 0.3
+        <4-Cl-PHE>: 9.0
+        <4-F-PHE>: 3.0
+        <4-CF3-PHE>: 2.5
+        <F5-PHE>: 2.0
+        <4-Br-PHE>: 2.0
+        <4-I-PHE>: 1.5
+        <D-1-Nal>: 1.5
+        <1-NAL>: 1.5
+        <L-Bip>: 1.5
+        <2-NAL>: 1.0
+      CON:
+        P: 0.1
+        <AIB>: 10.0
+        <ACHC>: 1.5
+        <4-HYP>: 1.0
+        <3-HYP>: 0.8
+        <Pip>: 0.8
+        <Oic>: 0.5
+        <SAR>: 0.5
+        <D-4-HYP>: 0.5
+        <D-PRO>: 0.3
+  aasp:
+    abbreviation: AASP
+    display_name: Alternating Amphipathic Short Peptides
+    description: Lipid-free alternating amphipathic short peptides combining aromatic and cationic residues.
+    length_range:
+    - 4
+    - 50
+    minimum_net_charge: 1.0
+    ncaa_density_range:
+    - 0.4
+    - 0.9
+    long_length_density_range:
+    - 0.1
+    - 0.25
+    length_band_profiles:
+    - min_length: 4
+      max_length: 10
+      ncaa_density_range:
+      - 0.4
+      - 0.9
+      repeat_bonus: 1.08
+      pattern_weight_multiplier: 1.08
+      extension_unit_roles:
+      - ARO
+      - CAT
+    - min_length: 11
+      max_length: 20
+      ncaa_density_range:
+      - 0.25
+      - 0.55
+      repeat_bonus: 1.0
+      pattern_weight_multiplier: 0.92
+      extension_unit_roles:
+      - ARO
+      - CAT
+      connector_roles:
+      - POL
+      connector_interval: 3
+    - min_length: 21
+      max_length: 35
+      ncaa_density_range:
+      - 0.18
+      - 0.35
+      repeat_bonus: 0.95
+      pattern_weight_multiplier: 0.8
+      extension_unit_roles:
+      - ARO
+      - CAT
+      connector_roles:
+      - POL
+      connector_interval: 2
+    - min_length: 36
+      max_length: 50
+      ncaa_density_range:
+      - 0.18
+      - 0.35
+      repeat_bonus: 0.95
+      pattern_weight_multiplier: 0.8
+      extension_unit_roles:
+      - ARO
+      - CAT
+      connector_roles:
+      - POL
+      connector_interval: 2
+    ncaa_weight_scale: 0.8
+    lipidation_required: false
+    n_terminal_mod_bias:
+      none: 0.9
+      Acetyl: 0.1
+    role_patterns:
+    - name: aro_cat_aro_cat_aro
+      roles:
+      - ARO
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      weight: 4.5
+      ncaa_density_range:
+      - 0.9
+      - 1.0
+      position_weight_overrides:
+        0:
+          <L-Bip>: 1.35
+          <4-Cl-PHE>: 1.05
+        1:
+          <D-LYS>: 1.25
+        2:
+          <4-Cl-PHE>: 1.6
+          <L-Bip>: 0.9
+        3:
+          <D-LYS>: 1.4
+        4:
+          <4-Cl-PHE>: 2.6
+          <L-Bip>: 0.4
+      role_weight_overrides:
+        ARO:
+          <L-Bip>: 9.0
+          <4-Cl-PHE>: 12.0
+          <4-F-PHE>: 1.0
+          W: 0.1
+          F: 0.1
+          Y: 0.05
+        CAT:
+          <D-LYS>: 12.0
+          <D-ARG>: 1.0
+          <DAB>: 1.0
+          K: 0.2
+          R: 0.2
+    - name: aro_cat_aro_cat
+      roles:
+      - ARO
+      - CAT
+      - ARO
+      - CAT
+      weight: 2.5
+    - name: cat_aro_cat_aro_cat
+      roles:
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      - CAT
+      weight: 2.0
+    - name: aro_cat_aro_cat_aro_cat
+      roles:
+      - ARO
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      - CAT
+      weight: 1.5
+    - name: cat_aro_cat_aro
+      roles:
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      weight: 1.5
+    - name: cat_aro_cat_aro_cat_aro
+      roles:
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      - CAT
+      - ARO
+      weight: 1.2
+    role_weight_overrides:
+      CAT:
+        R: 1.0
+        K: 1.0
+        H: 0.05
+        <D-LYS>: 8.0
+        <D-ARG>: 3.5
+        <DAB>: 2.0
+        <ORN>: 2.0
+        <DAP>: 1.5
+        <D-ORN>: 1.0
+        <D-DAB>: 1.0
+        <HARG>: 1.0
+        <Api>: 0.5
+      ARO:
+        W: 2.0
+        F: 1.5
+        Y: 0.3
+        <L-Bip>: 8.0
+        <4-Cl-PHE>: 7.0
+        <4-F-PHE>: 3.0
+        <4-CF3-PHE>: 2.5
+        <2-NAL>: 3.0
+        <1-NAL>: 2.5
+        <D-1-Nal>: 2.5
+        <F5-PHE>: 2.0
+        <4-Br-PHE>: 2.0
+        <4-I-PHE>: 1.5
+        <hPhe>: 1.5
+        <Phg>: 1.0
+        <N-Me-Phe>: 1.0

@@ -1,0 +1,2075 @@
+{
+  "library_version": "2026.08.24-production-core-20block",
+  "description": "Compact 20-building-block NCAA library for the frozen four-family formal generation workflow.",
+  "metadata": {
+    "total_ncaa": 20,
+    "total_terminal_modifiers": 5,
+    "library_layer": "production_core",
+    "design_goal": "Cover cationic, aromatic and hydrophobic anchors, conformational constraints, and explicit D-residue building blocks used by the frozen family grammars.",
+    "selection_basis": [
+      "Defined chemical identity and stereochemistry",
+      "Pharmacophore role in the four-family design space",
+      "Compatibility with residue-level peptide assembly"
+    ],
+    "d_residue_policy": "D residues are sampled as explicit building blocks; no post-generation D/L flipping is performed.",
+    "formal_usage": "The same production-core library is available to FAMP, BAP, CRP, and AASP under family-specific frozen weights."
+  },
+  "definitions": {
+    "hydrophobic_aromatic": [
+      {
+        "identity": {
+          "code": "<1-NAL>",
+          "name_en": "L-1-Naphthylalanine",
+          "smiles": "N[C@@H](Cc1cccc2ccccc12)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@H](Cc1cccc2ccccc12)[NH2:1]",
+          "base_aa": "W",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "aromatic_anchor"
+          ],
+          "allowed_strategies": [
+            "aromatic_extended"
+          ]
+        },
+        "classification": {
+          "category": "hydrophobic_aromatic",
+          "tags": [
+            "extended_aromatic",
+            "bulky",
+            "membrane_anchoring"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 3,
+          "aromatic_role": true,
+          "relative_volume": 1.55
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@@H](Cc1cccc2ccccc12)C(=O)O",
+          "mw_rdkit": 215.252,
+          "exact_mw": 215.095,
+          "clogp_rdkit": 1.7942,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 16,
+          "hetero_atoms": 3,
+          "ring_count": 2,
+          "aromatic_rings": 2,
+          "fraction_csp3": 0.1538,
+          "formal_charge": 0,
+          "formula": "C13H13NO2",
+          "clogp": 1.7942,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Patch1995",
+              "type": "literature"
+            },
+            {
+              "id": "Zhu2014_AMP_NAL",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<2-NAL>",
+          "name_en": "L-2-Naphthylalanine",
+          "smiles": "N[C@@H](Cc1ccc2ccccc2c1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@H](Cc1ccc2ccccc2c1)[NH2:1]",
+          "base_aa": "W",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "aromatic_anchor"
+          ],
+          "allowed_strategies": [
+            "aromatic_extended"
+          ]
+        },
+        "classification": {
+          "category": "hydrophobic_aromatic",
+          "tags": [
+            "extended_aromatic",
+            "bulky",
+            "membrane_anchoring"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 3,
+          "aromatic_role": true,
+          "relative_volume": 1.55
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@@H](Cc1ccc2ccccc2c1)C(=O)O",
+          "mw_rdkit": 215.252,
+          "exact_mw": 215.095,
+          "clogp_rdkit": 1.7942,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 16,
+          "hetero_atoms": 3,
+          "ring_count": 2,
+          "aromatic_rings": 2,
+          "fraction_csp3": 0.1538,
+          "formal_charge": 0,
+          "formula": "C13H13NO2",
+          "clogp": 1.7942,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Patch1995",
+              "type": "literature"
+            },
+            {
+              "id": "Zhu2014_AMP_NAL",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<L-Bip>",
+          "name_en": "L-4,4'-Biphenylalanine",
+          "smiles": "N[C@@H](Cc1ccc(-c2ccccc2)cc1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@H](Cc1ccc(-c2ccccc2)cc1)[NH2:1]",
+          "base_aa": "F",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "aromatic_anchor"
+          ],
+          "allowed_strategies": [
+            "aromatic_extended"
+          ]
+        },
+        "classification": {
+          "category": "hydrophobic_aromatic",
+          "tags": [
+            "extended_aromatic",
+            "very_bulky",
+            "membrane_anchoring",
+            "hydrophobic"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 3.5,
+          "aromatic_role": true,
+          "relative_volume": 1.75
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@@H](Cc1ccc(-c2ccccc2)cc1)C(=O)O",
+          "mw_rdkit": 241.29,
+          "exact_mw": 241.11,
+          "clogp_rdkit": 2.308,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 4,
+          "heavy_atoms": 18,
+          "hetero_atoms": 3,
+          "ring_count": 2,
+          "aromatic_rings": 2,
+          "fraction_csp3": 0.1333,
+          "formal_charge": 0,
+          "formula": "C15H15NO2",
+          "clogp": 2.308,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Patch2003",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<D-1-Nal>",
+          "name_en": "D-1-Naphthylalanine",
+          "smiles": "N[C@H](Cc1cccc2ccccc12)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@@H](Cc1cccc2ccccc12)[NH2:1]",
+          "base_aa": "W",
+          "stereochemistry_label": "D"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "aromatic_anchor",
+            "d_residue"
+          ],
+          "allowed_strategies": [
+            "d_amino_acid",
+            "aromatic_extended"
+          ]
+        },
+        "classification": {
+          "category": "hydrophobic_aromatic",
+          "tags": [
+            "d_type",
+            "extended_aromatic",
+            "bulky",
+            "protease_resistant"
+          ],
+          "is_d_type": true,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 3,
+          "aromatic_role": true,
+          "relative_volume": 1.55
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@H](Cc1cccc2ccccc12)C(=O)O",
+          "mw_rdkit": 215.252,
+          "exact_mw": 215.095,
+          "clogp_rdkit": 1.7942,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 16,
+          "hetero_atoms": 3,
+          "ring_count": 2,
+          "aromatic_rings": 2,
+          "fraction_csp3": 0.1538,
+          "formal_charge": 0,
+          "formula": "C13H13NO2",
+          "clogp": 1.7942,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Patch1995",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<CHA>",
+          "name_en": "L-Cyclohexylalanine",
+          "smiles": "N[C@@H](CC1CCCCC1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@H](CC1CCCCC1)[NH2:1]",
+          "base_aa": "F",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "L",
+            "I",
+            "V"
+          ],
+          "pharmacophore_roles": [
+            "hydrophobic_anchor"
+          ],
+          "allowed_strategies": [
+            "aromatic_extended",
+            "hydrophobic_conservative"
+          ]
+        },
+        "classification": {
+          "category": "hydrophobic_aromatic",
+          "tags": [
+            "hydrophobic",
+            "non_aromatic",
+            "membrane_inserting",
+            "classic_amp"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 2.8,
+          "aromatic_role": false,
+          "relative_volume": 1.45
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@@H](CC1CCCCC1)C(=O)O",
+          "mw_rdkit": 171.24,
+          "exact_mw": 171.126,
+          "clogp_rdkit": 1.3687,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 12,
+          "hetero_atoms": 3,
+          "ring_count": 1,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.8889,
+          "formal_charge": 0,
+          "formula": "C9H17NO2",
+          "clogp": 1.3687,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Chen2005_CHA_AMP",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      }
+    ],
+    "cationic_extended": [
+      {
+        "identity": {
+          "code": "<ORN>",
+          "name_en": "L-Ornithine",
+          "smiles": "C(C[C@@H](C(=O)O)N)CN",
+          "mapped_smiles": "NCCC[C@H]([NH2:1])[C:2](=O)O",
+          "base_aa": "K",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "K",
+            "R",
+            "H"
+          ],
+          "pharmacophore_roles": [
+            "cationic"
+          ],
+          "allowed_strategies": [
+            "basic_extended"
+          ]
+        },
+        "classification": {
+          "category": "cationic_extended",
+          "tags": [
+            "cationic",
+            "short_chain",
+            "membrane_binding",
+            "pubchem_validated"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 1,
+          "hydrophobicity_ww": -0.5,
+          "aromatic_role": false,
+          "relative_volume": 0.9
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "NCCC[C@H](N)C(=O)O",
+          "mw_rdkit": 132.163,
+          "exact_mw": 132.0899,
+          "clogp_rdkit": -0.8628,
+          "tpsa_rdkit": 89.34,
+          "hbd_rdkit": 3,
+          "hba_rdkit": 3,
+          "rotb_rdkit": 4,
+          "heavy_atoms": 9,
+          "hetero_atoms": 4,
+          "ring_count": 0,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.8,
+          "formal_charge": 0,
+          "formula": "C5H12N2O2",
+          "clogp": -0.8628,
+          "tpsa": 89.34,
+          "hbd": 3,
+          "hba": 3
+        },
+        "evidence": {
+          "curated_property_source": "Horne2009",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Horne2009",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<DAB>",
+          "name_en": "L-2,4-Diaminobutyric acid",
+          "smiles": "C(CN)[C@@H](C(=O)O)N",
+          "mapped_smiles": "NCC[C@H]([NH2:1])[C:2](=O)O",
+          "base_aa": "K",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "K",
+            "R",
+            "H"
+          ],
+          "pharmacophore_roles": [
+            "cationic"
+          ],
+          "allowed_strategies": [
+            "basic_extended"
+          ]
+        },
+        "classification": {
+          "category": "cationic_extended",
+          "tags": [
+            "cationic",
+            "very_short_chain",
+            "high_charge_density",
+            "pubchem_validated"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 1,
+          "hydrophobicity_ww": 0,
+          "aromatic_role": false,
+          "relative_volume": 0.8
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "NCC[C@H](N)C(=O)O",
+          "mw_rdkit": 118.136,
+          "exact_mw": 118.0742,
+          "clogp_rdkit": -1.2529,
+          "tpsa_rdkit": 89.34,
+          "hbd_rdkit": 3,
+          "hba_rdkit": 3,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 8,
+          "hetero_atoms": 4,
+          "ring_count": 0,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.75,
+          "formal_charge": 0,
+          "formula": "C4H10N2O2",
+          "clogp": -1.2529,
+          "tpsa": 89.34,
+          "hbd": 3,
+          "hba": 3
+        },
+        "evidence": {
+          "curated_property_source": "Horne2009",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Horne2009",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<DAP>",
+          "name_en": "L-2,3-Diaminopropionic acid",
+          "smiles": "C([C@@H](C(=O)O)N)N",
+          "mapped_smiles": "NC[C@H]([NH2:1])[C:2](=O)O",
+          "base_aa": "K",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "K",
+            "R",
+            "H"
+          ],
+          "pharmacophore_roles": [
+            "cationic"
+          ],
+          "allowed_strategies": [
+            "basic_extended"
+          ]
+        },
+        "classification": {
+          "category": "cationic_extended",
+          "tags": [
+            "cationic",
+            "minimal_sidechain",
+            "extreme_charge_density",
+            "pubchem_validated"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 1,
+          "hydrophobicity_ww": 0.2,
+          "aromatic_role": false,
+          "relative_volume": 0.7
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "NC[C@H](N)C(=O)O",
+          "mw_rdkit": 104.109,
+          "exact_mw": 104.0586,
+          "clogp_rdkit": -1.643,
+          "tpsa_rdkit": 89.34,
+          "hbd_rdkit": 3,
+          "hba_rdkit": 3,
+          "rotb_rdkit": 2,
+          "heavy_atoms": 7,
+          "hetero_atoms": 4,
+          "ring_count": 0,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.6667,
+          "formal_charge": 0,
+          "formula": "C3H8N2O2",
+          "clogp": -1.643,
+          "tpsa": 89.34,
+          "hbd": 3,
+          "hba": 3
+        },
+        "evidence": {
+          "curated_property_source": "Horne2009",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Horne2009",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      }
+    ],
+    "fluorinated": [
+      {
+        "identity": {
+          "code": "<4-F-PHE>",
+          "name_en": "L-4-Fluorophenylalanine",
+          "smiles": "N[C@@H](Cc1ccc(F)cc1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@H](Cc1ccc(F)cc1)[NH2:1]",
+          "base_aa": "F",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "aromatic_anchor",
+            "halogenated_anchor"
+          ],
+          "allowed_strategies": [
+            "halogenated",
+            "aromatic_extended"
+          ]
+        },
+        "classification": {
+          "category": "fluorinated",
+          "tags": [
+            "fluorinated",
+            "aromatic",
+            "metabolic_stable",
+            "enhanced_membrane_penetration"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 2.4,
+          "aromatic_role": true,
+          "relative_volume": 1.05
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@@H](Cc1ccc(F)cc1)C(=O)O",
+          "mw_rdkit": 183.182,
+          "exact_mw": 183.0696,
+          "clogp_rdkit": 0.7801,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 13,
+          "hetero_atoms": 4,
+          "ring_count": 1,
+          "aromatic_rings": 1,
+          "fraction_csp3": 0.2222,
+          "formal_charge": 0,
+          "formula": "C9H10FNO2",
+          "clogp": 0.7801,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Pomerantz2012",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Pomerantz2012",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<4-CF3-PHE>",
+          "name_en": "L-4-Trifluoromethylphenylalanine",
+          "smiles": "N[C@@H](Cc1ccc(C(F)(F)F)cc1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@H](Cc1ccc(C(F)(F)F)cc1)[NH2:1]",
+          "base_aa": "F",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "aromatic_anchor",
+            "halogenated_anchor"
+          ],
+          "allowed_strategies": [
+            "halogenated",
+            "aromatic_extended"
+          ]
+        },
+        "classification": {
+          "category": "fluorinated",
+          "tags": [
+            "fluorinated",
+            "highly_hydrophobic",
+            "metabolic_stable"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 2.8,
+          "aromatic_role": true,
+          "relative_volume": 1.25
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@@H](Cc1ccc(C(F)(F)F)cc1)C(=O)O",
+          "mw_rdkit": 233.189,
+          "exact_mw": 233.0664,
+          "clogp_rdkit": 1.6598,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 16,
+          "hetero_atoms": 6,
+          "ring_count": 1,
+          "aromatic_rings": 1,
+          "fraction_csp3": 0.3,
+          "formal_charge": 0,
+          "formula": "C10H10F3NO2",
+          "clogp": 1.6598,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Pomerantz2012",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Pomerantz2012",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      }
+    ],
+    "constrained": [
+      {
+        "identity": {
+          "code": "<AIB>",
+          "name_en": "α-Aminoisobutyric acid",
+          "smiles": "CC(C)(N)C(=O)O",
+          "mapped_smiles": "CC(C)([NH2:1])[C:2](=O)O",
+          "base_aa": "A",
+          "stereochemistry_label": "achiral"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "A",
+            "G"
+          ],
+          "pharmacophore_roles": [
+            "constrained"
+          ],
+          "allowed_strategies": [
+            "constrained"
+          ]
+        },
+        "classification": {
+          "category": "constrained",
+          "tags": [
+            "alpha_branched",
+            "helix_inducer",
+            "constrained",
+            "achiral"
+          ],
+          "is_d_type": false,
+          "is_chiral": false
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 0.3,
+          "aromatic_role": false,
+          "relative_volume": 1.15
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "CC(C)(N)C(=O)O",
+          "mw_rdkit": 103.121,
+          "exact_mw": 103.0633,
+          "clogp_rdkit": -0.1917,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 1,
+          "heavy_atoms": 7,
+          "hetero_atoms": 3,
+          "ring_count": 0,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.75,
+          "formal_charge": 0,
+          "formula": "C4H9NO2",
+          "clogp": -0.1917,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Horne2009",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Horne2009",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      }
+    ],
+    "modified": [
+      {
+        "identity": {
+          "code": "<4-Cl-PHE>",
+          "name_en": "L-4-Chlorophenylalanine",
+          "smiles": "N[C@@H](Cc1ccc(Cl)cc1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@H](Cc1ccc(Cl)cc1)[NH2:1]",
+          "base_aa": "F",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "aromatic_anchor",
+            "halogenated_anchor"
+          ],
+          "allowed_strategies": [
+            "halogenated",
+            "aromatic_extended"
+          ]
+        },
+        "classification": {
+          "category": "modified",
+          "tags": [
+            "halogenated",
+            "aromatic",
+            "enhanced_membrane_penetration"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 2.6,
+          "aromatic_role": true,
+          "relative_volume": 1.1
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@@H](Cc1ccc(Cl)cc1)C(=O)O",
+          "mw_rdkit": 199.637,
+          "exact_mw": 199.04,
+          "clogp_rdkit": 1.2944,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 13,
+          "hetero_atoms": 4,
+          "ring_count": 1,
+          "aromatic_rings": 1,
+          "fraction_csp3": 0.2222,
+          "formal_charge": 0,
+          "formula": "C9H10ClNO2",
+          "clogp": 1.2944,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "ClPhe_AMP",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      }
+    ],
+    "d_amino_acids": [
+      {
+        "identity": {
+          "code": "<D-ARG>",
+          "name_en": "D-Arginine",
+          "smiles": "N[C@H](CCCNC(=N)N)C(=O)O",
+          "mapped_smiles": "N=C(N)NCCC[C@@H]([NH2:1])[C:2](=O)O",
+          "base_aa": "R",
+          "stereochemistry_label": "D"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "K",
+            "R",
+            "H"
+          ],
+          "pharmacophore_roles": [
+            "d_residue",
+            "cationic"
+          ],
+          "allowed_strategies": [
+            "d_amino_acid"
+          ]
+        },
+        "classification": {
+          "category": "d_amino_acids",
+          "tags": [
+            "d_type",
+            "cationic",
+            "protease_resistant"
+          ],
+          "is_d_type": true,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 1,
+          "hydrophobicity_ww": -1.81,
+          "aromatic_role": false,
+          "relative_volume": 1
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N=C(N)NCCC[C@@H](N)C(=O)O",
+          "mw_rdkit": 174.204,
+          "exact_mw": 174.1117,
+          "clogp_rdkit": -1.3384,
+          "tpsa_rdkit": 125.22,
+          "hbd_rdkit": 5,
+          "hba_rdkit": 3,
+          "rotb_rdkit": 5,
+          "heavy_atoms": 12,
+          "hetero_atoms": 6,
+          "ring_count": 0,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.6667,
+          "formal_charge": 0,
+          "formula": "C6H14N4O2",
+          "clogp": -1.3384,
+          "tpsa": 125.22,
+          "hbd": 5,
+          "hba": 3
+        },
+        "evidence": {
+          "curated_property_source": "Hamamoto2002",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Hamamoto2002",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<D-LYS>",
+          "name_en": "D-Lysine",
+          "smiles": "NCCCC[C@@H](N)C(=O)O",
+          "mapped_smiles": "NCCCC[C@@H]([NH2:1])[C:2](=O)O",
+          "base_aa": "K",
+          "stereochemistry_label": "D"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "K",
+            "R",
+            "H"
+          ],
+          "pharmacophore_roles": [
+            "d_residue",
+            "cationic"
+          ],
+          "allowed_strategies": [
+            "d_amino_acid"
+          ]
+        },
+        "classification": {
+          "category": "d_amino_acids",
+          "tags": [
+            "d_type",
+            "cationic",
+            "protease_resistant"
+          ],
+          "is_d_type": true,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 1,
+          "hydrophobicity_ww": -1.15,
+          "aromatic_role": false,
+          "relative_volume": 1
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "NCCCC[C@@H](N)C(=O)O",
+          "mw_rdkit": 146.19,
+          "exact_mw": 146.1055,
+          "clogp_rdkit": -0.4727,
+          "tpsa_rdkit": 89.34,
+          "hbd_rdkit": 3,
+          "hba_rdkit": 3,
+          "rotb_rdkit": 5,
+          "heavy_atoms": 10,
+          "hetero_atoms": 4,
+          "ring_count": 0,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.8333,
+          "formal_charge": 0,
+          "formula": "C6H14N2O2",
+          "clogp": -0.4727,
+          "tpsa": 89.34,
+          "hbd": 3,
+          "hba": 3
+        },
+        "evidence": {
+          "curated_property_source": "Hamamoto2002",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Hamamoto2002",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<D-TRP>",
+          "name_en": "D-Tryptophan",
+          "smiles": "N[C@H](Cc1c[nH]c2ccccc12)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@@H](Cc1c[nH]c2ccccc12)[NH2:1]",
+          "base_aa": "W",
+          "stereochemistry_label": "D"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F",
+            "W",
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "d_residue",
+            "aromatic_anchor"
+          ],
+          "allowed_strategies": [
+            "d_amino_acid"
+          ]
+        },
+        "classification": {
+          "category": "d_amino_acids",
+          "tags": [
+            "d_type",
+            "aromatic",
+            "bulky",
+            "indole",
+            "protease_resistant"
+          ],
+          "is_d_type": true,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 2.09,
+          "aromatic_role": true,
+          "relative_volume": 1
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@H](Cc1c[nH]c2ccccc12)C(=O)O",
+          "mw_rdkit": 204.229,
+          "exact_mw": 204.0899,
+          "clogp_rdkit": 1.1223,
+          "tpsa_rdkit": 79.11,
+          "hbd_rdkit": 3,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 15,
+          "hetero_atoms": 4,
+          "ring_count": 2,
+          "aromatic_rings": 2,
+          "fraction_csp3": 0.1818,
+          "formal_charge": 0,
+          "formula": "C11H12N2O2",
+          "clogp": 1.1223,
+          "tpsa": 79.11,
+          "hbd": 3,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Hamamoto2002",
+          "property_provenance": "seeded_from_existing_property_pipeline",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "Hamamoto2002",
+              "type": "library_reference"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<D-PRO>",
+          "name_en": "D-Proline",
+          "smiles": "O=C(O)[C@H]1CCCN1",
+          "mapped_smiles": "O=[C:2](O)[C@H]1CCC[NH:1]1",
+          "base_aa": "P",
+          "stereochemistry_label": "D"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "P"
+          ],
+          "pharmacophore_roles": [
+            "d_residue",
+            "constrained"
+          ],
+          "allowed_strategies": [
+            "d_amino_acid"
+          ]
+        },
+        "classification": {
+          "category": "d_amino_acids",
+          "tags": [
+            "d_type",
+            "constrained",
+            "protease_resistant",
+            "helix_breaker"
+          ],
+          "is_d_type": true,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 0.5,
+          "aromatic_role": false,
+          "relative_volume": 0.85
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "O=C(O)[C@H]1CCCN1",
+          "mw_rdkit": 115.132,
+          "exact_mw": 115.063,
+          "clogp_rdkit": -0.177,
+          "tpsa_rdkit": 49.33,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 1,
+          "heavy_atoms": 8,
+          "hetero_atoms": 3,
+          "ring_count": 1,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.8,
+          "formal_charge": 0,
+          "formula": "C5H9NO2",
+          "clogp": -0.177,
+          "tpsa": 49.33,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "DPro_AMP",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      },
+      {
+        "identity": {
+          "code": "<D-PHE>",
+          "name_en": "D-Phenylalanine",
+          "smiles": "N[C@H](Cc1ccccc1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@@H](Cc1ccccc1)[NH2:1]",
+          "base_aa": "F",
+          "stereochemistry_label": "D"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "F"
+          ],
+          "pharmacophore_roles": [
+            "d_residue",
+            "aromatic_anchor"
+          ],
+          "allowed_strategies": [
+            "d_amino_acid"
+          ]
+        },
+        "classification": {
+          "category": "d_amino_acids",
+          "tags": [
+            "d_type",
+            "aromatic",
+            "hydrophobic",
+            "protease_resistant"
+          ],
+          "is_d_type": true,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 1.13,
+          "aromatic_role": true,
+          "relative_volume": 1
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@H](Cc1ccccc1)C(=O)O",
+          "mw_rdkit": 165.192,
+          "exact_mw": 165.079,
+          "clogp_rdkit": 0.641,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 12,
+          "hetero_atoms": 3,
+          "ring_count": 1,
+          "aromatic_rings": 1,
+          "fraction_csp3": 0.2222,
+          "formal_charge": 0,
+          "formula": "C9H11NO2",
+          "clogp": 0.641,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "curated_D_amino_acid_entry",
+          "property_provenance": "standard_amino_acid_D_enantiomer_block",
+          "note": "Added as explicit D-type building block; not generated by post-hoc chirality flipping."
+        },
+        "assembly": {
+          "internal_substitution_allowed": true,
+          "terminal_substitution_allowed": true
+        }
+      },
+      {
+        "identity": {
+          "code": "<D-TYR>",
+          "name_en": "D-Tyrosine",
+          "smiles": "N[C@H](Cc1ccc(O)cc1)C(=O)O",
+          "mapped_smiles": "O=[C:2](O)[C@@H](Cc1ccc(O)cc1)[NH2:1]",
+          "base_aa": "Y",
+          "stereochemistry_label": "D"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "Y"
+          ],
+          "pharmacophore_roles": [
+            "d_residue",
+            "aromatic_anchor"
+          ],
+          "allowed_strategies": [
+            "d_amino_acid"
+          ]
+        },
+        "classification": {
+          "category": "d_amino_acids",
+          "tags": [
+            "d_type",
+            "aromatic",
+            "phenolic",
+            "protease_resistant"
+          ],
+          "is_d_type": true,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 0.94,
+          "aromatic_role": true,
+          "relative_volume": 1.05
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@H](Cc1ccc(O)cc1)C(=O)O",
+          "mw_rdkit": 181.191,
+          "exact_mw": 181.0739,
+          "clogp_rdkit": 0.3466,
+          "tpsa_rdkit": 83.55,
+          "hbd_rdkit": 3,
+          "hba_rdkit": 3,
+          "rotb_rdkit": 3,
+          "heavy_atoms": 13,
+          "hetero_atoms": 4,
+          "ring_count": 1,
+          "aromatic_rings": 1,
+          "fraction_csp3": 0.2222,
+          "formal_charge": 0,
+          "formula": "C9H11NO3",
+          "clogp": 0.3466,
+          "tpsa": 83.55,
+          "hbd": 3,
+          "hba": 3
+        },
+        "evidence": {
+          "curated_property_source": "curated_D_amino_acid_entry",
+          "property_provenance": "standard_amino_acid_D_enantiomer_block",
+          "note": "Added as explicit D-type building block; not generated by post-hoc chirality flipping."
+        },
+        "assembly": {
+          "internal_substitution_allowed": true,
+          "terminal_substitution_allowed": true
+        }
+      }
+    ],
+    "hydrophobic_aliphatic": [
+      {
+        "identity": {
+          "code": "<NLE>",
+          "name_en": "L-Norleucine",
+          "smiles": "CCCC[C@H](N)C(=O)O",
+          "mapped_smiles": "CCCC[C@H]([NH2:1])[C:2](=O)O",
+          "base_aa": "M",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "M",
+            "L",
+            "I",
+            "V"
+          ],
+          "pharmacophore_roles": [
+            "hydrophobic_anchor"
+          ],
+          "allowed_strategies": [
+            "hydrophobic_conservative"
+          ]
+        },
+        "classification": {
+          "category": "hydrophobic_aliphatic",
+          "tags": [
+            "hydrophobic",
+            "linear_chain",
+            "met_bioisostere",
+            "classic"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 2,
+          "aromatic_role": false,
+          "relative_volume": 1.1
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "CCCC[C@H](N)C(=O)O",
+          "mw_rdkit": 131.175,
+          "exact_mw": 131.095,
+          "clogp_rdkit": 0.5885,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 4,
+          "heavy_atoms": 9,
+          "hetero_atoms": 3,
+          "ring_count": 0,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.8333,
+          "formal_charge": 0,
+          "formula": "C6H13NO2",
+          "clogp": 0.5885,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "PubChem_validated",
+          "property_provenance": "literature_curated_2026_04",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "PubChem_CID_21236",
+              "type": "database"
+            },
+            {
+              "id": "Nle_met_replacement",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      }
+    ],
+    "beta_amino_acids": [
+      {
+        "identity": {
+          "code": "<ACHC>",
+          "name_en": "trans-2-Aminocyclohexanecarboxylic acid",
+          "smiles": "N[C@H]1CCCC[C@@H]1C(=O)O",
+          "mapped_smiles": "[NH2:1][C@H]1CCCC[C@@H]1[C:2](=O)O",
+          "base_aa": "A",
+          "stereochemistry_label": "L"
+        },
+        "role": {
+          "entry_type": "residue",
+          "usage_scope": "backbone",
+          "allowed_positions": [
+            "internal",
+            "n_terminal",
+            "c_terminal"
+          ],
+          "allowed_target_residues": [
+            "A",
+            "L"
+          ],
+          "pharmacophore_roles": [
+            "constrained"
+          ],
+          "allowed_strategies": [
+            "beta_foldamer",
+            "constrained"
+          ]
+        },
+        "classification": {
+          "category": "beta_amino_acids",
+          "tags": [
+            "beta_amino_acid",
+            "cyclic",
+            "constrained",
+            "14_helix_inducer",
+            "foldamer"
+          ],
+          "is_d_type": false,
+          "is_chiral": true
+        },
+        "curated_properties": {
+          "charge_ph7_residue": 0,
+          "hydrophobicity_ww": 1.5,
+          "aromatic_role": false,
+          "relative_volume": 1.15
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N[C@H]1CCCC[C@@H]1C(=O)O",
+          "mw_rdkit": 143.186,
+          "exact_mw": 143.095,
+          "clogp_rdkit": 0.5885,
+          "tpsa_rdkit": 63.32,
+          "hbd_rdkit": 2,
+          "hba_rdkit": 2,
+          "rotb_rdkit": 1,
+          "heavy_atoms": 10,
+          "hetero_atoms": 3,
+          "ring_count": 1,
+          "aromatic_rings": 0,
+          "fraction_csp3": 0.8571,
+          "formal_charge": 0,
+          "formula": "C7H13NO2",
+          "clogp": 0.5885,
+          "tpsa": 63.32,
+          "hbd": 2,
+          "hba": 2
+        },
+        "evidence": {
+          "curated_property_source": "Literature_AMP_classic",
+          "property_provenance": "literature_curated_2026_04_web_search",
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_for_default_backbone",
+          "references": [
+            {
+              "id": "ACHC_foldamer_AMP",
+              "type": "literature"
+            },
+            {
+              "id": "Nature_Chem_2020_foldamer",
+              "type": "literature"
+            }
+          ]
+        },
+        "assembly": {
+          "has_free_amino": true,
+          "has_free_carboxyl": true,
+          "internal_substitution_allowed": true,
+          "terminal_only": false,
+          "is_capping_group": false
+        }
+      }
+    ]
+  },
+  "modifiers": {
+    "n_terminal": {
+      "C8": {
+        "identity": {
+          "code": "C8",
+          "name_en": "Octanoyl (Caprylic acid)",
+          "smiles": "CCCCCCCC(=O)",
+          "mapped_smiles": null
+        },
+        "role": {
+          "entry_type": "terminal_modifier",
+          "modifier_position": "n_terminal",
+          "usage_scope": "terminal_modifier",
+          "allowed_positions": [
+            "n_terminal"
+          ],
+          "pharmacophore_roles": [
+            "n_terminal_lipid"
+          ],
+          "allowed_strategies": []
+        },
+        "classification": {
+          "tags": [
+            "fatty_acid",
+            "lipidation",
+            "c8"
+          ],
+          "is_chiral": false
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "CCCCCCCC=O",
+          "structure_scope": "reactive_fragment",
+          "formula": "C8H16O"
+        },
+        "evidence": {
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_terminal_modifier",
+          "references": [
+            {
+              "id": "Makovitzki2006_PNAS",
+              "type": "literature"
+            },
+            {
+              "id": "Chu-Kung2010_lipidation_chainlength",
+              "type": "literature"
+            },
+            {
+              "id": "PubChem_CID_379_octanoic_acid",
+              "type": "pubchem"
+            }
+          ],
+          "reference_note": "N-terminal fatty-acyl chain length (C8-C12) balances membrane insertion and hemolytic selectivity in ultrashort lipopeptides."
+        },
+        "assembly": {
+          "has_free_amino": false,
+          "has_free_carboxyl": false,
+          "internal_substitution_allowed": false,
+          "terminal_only": true,
+          "is_capping_group": true
+        }
+      },
+      "C10": {
+        "identity": {
+          "code": "C10",
+          "name_en": "Decanoyl (Capric acid)",
+          "smiles": "CCCCCCCCCC(=O)",
+          "mapped_smiles": null
+        },
+        "role": {
+          "entry_type": "terminal_modifier",
+          "modifier_position": "n_terminal",
+          "usage_scope": "terminal_modifier",
+          "allowed_positions": [
+            "n_terminal"
+          ],
+          "pharmacophore_roles": [
+            "n_terminal_lipid"
+          ],
+          "allowed_strategies": []
+        },
+        "classification": {
+          "tags": [
+            "fatty_acid",
+            "lipidation",
+            "c10"
+          ],
+          "is_chiral": false
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "CCCCCCCCCC=O",
+          "structure_scope": "reactive_fragment",
+          "formula": "C10H20O"
+        },
+        "evidence": {
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_terminal_modifier",
+          "references": [
+            {
+              "id": "Makovitzki2006_PNAS",
+              "type": "literature"
+            },
+            {
+              "id": "Chu-Kung2010_lipidation_chainlength",
+              "type": "literature"
+            },
+            {
+              "id": "PubChem_CID_2969_decanoic_acid",
+              "type": "pubchem"
+            }
+          ],
+          "reference_note": "N-terminal fatty-acyl chain length (C8-C12) balances membrane insertion and hemolytic selectivity in ultrashort lipopeptides."
+        },
+        "assembly": {
+          "has_free_amino": false,
+          "has_free_carboxyl": false,
+          "internal_substitution_allowed": false,
+          "terminal_only": true,
+          "is_capping_group": true
+        }
+      },
+      "C12": {
+        "identity": {
+          "code": "C12",
+          "name_en": "Lauroyl (Lauric acid)",
+          "smiles": "CCCCCCCCCCCC(=O)",
+          "mapped_smiles": null
+        },
+        "role": {
+          "entry_type": "terminal_modifier",
+          "modifier_position": "n_terminal",
+          "usage_scope": "terminal_modifier",
+          "allowed_positions": [
+            "n_terminal"
+          ],
+          "pharmacophore_roles": [
+            "n_terminal_lipid"
+          ],
+          "allowed_strategies": []
+        },
+        "classification": {
+          "tags": [
+            "fatty_acid",
+            "lipidation",
+            "c12",
+            "optimal_amp"
+          ],
+          "is_chiral": false
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "CCCCCCCCCCCC=O",
+          "structure_scope": "reactive_fragment",
+          "formula": "C12H24O"
+        },
+        "evidence": {
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_terminal_modifier",
+          "references": [
+            {
+              "id": "Makovitzki2006_PNAS",
+              "type": "literature"
+            },
+            {
+              "id": "Laverty2010_lauroyl_AMP",
+              "type": "literature"
+            },
+            {
+              "id": "PubChem_CID_3893_dodecanoic_acid",
+              "type": "pubchem"
+            }
+          ],
+          "reference_note": "N-terminal fatty-acyl chain length (C8-C12) balances membrane insertion and hemolytic selectivity in ultrashort lipopeptides."
+        },
+        "assembly": {
+          "has_free_amino": false,
+          "has_free_carboxyl": false,
+          "internal_substitution_allowed": false,
+          "terminal_only": true,
+          "is_capping_group": true
+        }
+      },
+      "Acetyl": {
+        "identity": {
+          "code": "Acetyl",
+          "name_en": "Acetyl group",
+          "smiles": "CC(=O)",
+          "mapped_smiles": null
+        },
+        "role": {
+          "entry_type": "terminal_modifier",
+          "modifier_position": "n_terminal",
+          "usage_scope": "terminal_modifier",
+          "allowed_positions": [
+            "n_terminal"
+          ],
+          "pharmacophore_roles": [
+            "n_terminal_cap"
+          ],
+          "allowed_strategies": []
+        },
+        "classification": {
+          "tags": [
+            "protection",
+            "n_cap"
+          ],
+          "is_chiral": false
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "CC=O",
+          "structure_scope": "reactive_fragment",
+          "formula": "C2H4O"
+        },
+        "evidence": {
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_terminal_modifier",
+          "references": []
+        },
+        "assembly": {
+          "has_free_amino": false,
+          "has_free_carboxyl": false,
+          "internal_substitution_allowed": false,
+          "terminal_only": true,
+          "is_capping_group": true
+        }
+      }
+    },
+    "c_terminal": {
+      "NH2": {
+        "identity": {
+          "code": "NH2",
+          "name_en": "Amide",
+          "smiles": "N",
+          "mapped_smiles": null
+        },
+        "role": {
+          "entry_type": "terminal_modifier",
+          "modifier_position": "c_terminal",
+          "usage_scope": "terminal_modifier",
+          "allowed_positions": [
+            "c_terminal"
+          ],
+          "pharmacophore_roles": [
+            "c_terminal_cap"
+          ],
+          "allowed_strategies": []
+        },
+        "classification": {
+          "tags": [
+            "amidation",
+            "c_cap",
+            "stability"
+          ],
+          "is_chiral": false
+        },
+        "computed_properties": {
+          "rdkit_valid": true,
+          "canonical_smiles": "N",
+          "structure_scope": "reactive_fragment",
+          "formula": "H3N"
+        },
+        "evidence": {
+          "computed_source": "rdkit_local",
+          "review_status": "accepted_terminal_modifier",
+          "references": []
+        },
+        "assembly": {
+          "has_free_amino": false,
+          "has_free_carboxyl": false,
+          "internal_substitution_allowed": false,
+          "terminal_only": true,
+          "is_capping_group": true
+        }
+      }
+    }
+  }
+}

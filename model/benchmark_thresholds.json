@@ -1,0 +1,31 @@
+{
+  "model": "Chem-ESM",
+  "input_contract": "Original row-aligned ESM and pretrained chemical features; AMP; batch size 32",
+  "released_checkpoints": {
+    "123": {
+      "threshold": 0.9300000000000002,
+      "historical_test_mcc": 0.8765653254279552,
+      "threshold_origin": "validation-selected threshold per seed"
+    },
+    "2024": {
+      "threshold": 0.9300000000000002,
+      "historical_test_mcc": 0.844526668334308,
+      "threshold_origin": "validation-selected threshold per seed"
+    },
+    "3407": {
+      "threshold": 0.9400000000000002,
+      "historical_test_mcc": 0.8786924365781612,
+      "threshold_origin": "validation-selected threshold per seed"
+    },
+    "42": {
+      "threshold": 0.29000000000000004,
+      "historical_test_mcc": 0.8469729621946913,
+      "threshold_origin": "validation-selected threshold per seed"
+    },
+    "7": {
+      "threshold": 0.9100000000000003,
+      "historical_test_mcc": 0.8661661932149476,
+      "threshold_origin": "validation-selected threshold per seed"
+    }
+  }
+}

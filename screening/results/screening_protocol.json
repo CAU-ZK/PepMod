@@ -1,0 +1,47 @@
+{
+  "workflow": "family_axis_stratified_within_group_deduplication",
+  "screening_gate_version": "length_domain_unanimous_5of5_endoprotease_p1_protected_family_axis_butina",
+  "predictions_file": "predictions_50000.csv.gz",
+  "input_prediction_count": 50000,
+  "residue_role_table_version": "1.1.1",
+  "residue_length_definition": "amino_acid_residues_only",
+  "aromatic_burden_definition": "sum_of_aromatic_rings",
+  "model_prediction_source": "five-seed Chem-ESM prediction table",
+  "model_gate": "length_domain_unanimous_vote",
+  "minimum_positive_votes": 5,
+  "short_domain_definition": "4-10 amino-acid residues",
+  "short_domain_vote_rule": "each of five seed logits must be at least 7.565745",
+  "long_domain_definition": ">=11 amino-acid residues",
+  "long_domain_vote_rule": "each seed probability must meet its validation threshold",
+  "experimental_panel_length_limit": 6,
+  "internal_endoprotease_site_protection": "exclude candidates containing an internal natural L-Lys, L-Arg, L-Phe, L-Trp, or L-Tyr residue with established trypsin or chymotrypsin P1 compatibility; D and noncanonical residues are retained",
+  "internal_endoprotease_site_protection_input_count": 1436,
+  "internal_endoprotease_site_protection_retained_count": 846,
+  "seed_probability_thresholds": {
+    "123": 0.93,
+    "2024": 0.93,
+    "3407": 0.94,
+    "42": 0.29,
+    "7": 0.91
+  },
+  "seed_votes_exported": true,
+  "family_stratification": {
+    "famp": "pre-specified C8, C10, and C12 lipid-chain coverage",
+    "bap": "three most supported family-internal pharmacophore topologies",
+    "crp": "three most supported family-internal pharmacophore topologies",
+    "aasp": "three most supported family-internal pharmacophore topologies"
+  },
+  "stratification_role": "Family-specific coverage strata: lipid-chain length for FAMP and top three pharmacophore topologies for BAP, CRP, and AASP.",
+  "cross_family_exact_structure_resolution": "structures generated under more than one family label were excluded from family-stratified selection and reported separately",
+  "cross_family_exact_structure_count": 8,
+  "within_stratum_deduplication": {
+    "algorithm": "Butina fixed-radius clustering",
+    "radius": 0.35,
+    "distance": "0.5 normalized token Levenshtein plus 0.5 atom-pair Tanimoto distance",
+    "atom_pair_fingerprint_bits": 2048,
+    "representative": "observed candidate from the largest subcluster with the fewest distinct residue building-block types",
+    "subcluster_tie_breaker": "mean mixed distance, canonical structure, and sequence",
+    "representative_tie_breaker": "mean mixed distance, canonical structure, then sequence",
+    "building_block_count_definition": "distinct residue identities with stereochemistry and substitution retained; terminal modifications excluded"
+  }
+}

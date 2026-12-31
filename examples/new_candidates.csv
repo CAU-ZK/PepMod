@@ -1,0 +1,4 @@
+final_sequence,smiles
+C8-<D-ARG><D-ARG><D-LYS><4-Cl-PHE><4-Cl-PHE>-NH2,CCCCCCCC(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCCN)C(=O)N[C@@H](Cc1ccc(Cl)cc1)C(=O)N[C@@H](Cc1ccc(Cl)cc1)C(N)=O
+C10-<D-ARG><4-Cl-PHE><D-ARG><4-Cl-PHE><D-ARG>-NH2,CCCCCCCCCC(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccc(Cl)cc1)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccc(Cl)cc1)C(=O)N[C@H](CCCNC(=N)N)C(N)=O
+C12-<D-ARG><D-ARG><D-ARG><4-Cl-PHE>F-NH2,CCCCCCCCCCCC(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccc(Cl)cc1)C(=O)N[C@@H](Cc1ccccc1)C(N)=O

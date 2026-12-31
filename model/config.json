@@ -1,0 +1,20 @@
+{
+  "hidden_dim": 256,
+  "dropout": 0.1008369425575345,
+  "final_residual_init": 0.28506407296471326,
+  "final_residual_max_scale": 0.515791177038171,
+  "batch_size": 32,
+  "epochs": 60,
+  "lr": 2.9393374521747743e-05,
+  "weight_decay": 4.604008001854458e-05,
+  "warmup_epochs": 3,
+  "warmup_start_lr": 1e-06,
+  "min_lr": 1e-06,
+  "patience": 20,
+  "max_grad_norm": 1.0,
+  "num_workers": 4,
+  "sampler": "domain_stratified_fixed",
+  "ncaa_batch_fraction": 0.25,
+  "loss": "binary_cross_entropy",
+  "selection_metric": "balanced_domain_mcc"
+}

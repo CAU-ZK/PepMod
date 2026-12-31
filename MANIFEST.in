@@ -1,0 +1,16 @@
+include README.md pyproject.toml LICENSE DATA_LICENSE.md THIRD_PARTY_NOTICES.md .gitignore
+recursive-include environments *.md *.txt *.yml
+recursive-include examples *.md *.csv
+recursive-include scripts *.py *.md
+recursive-include model *.py *.json *.md *.yaml *.pt *.ckpt
+recursive-include screening *.py *.json *.yaml *.csv
+recursive-include splits *.md *.csv
+recursive-include predictions *.csv.gz
+recursive-include generation *.py *.yaml *.json *.md
+recursive-include controls *.md *.json *.csv.gz
+prune build
+prune dist
+prune work
+prune repro_outputs
+prune reproduced_screening
+global-exclude *.pyc .DS_Store

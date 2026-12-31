@@ -1,0 +1,29 @@
+meta:
+  config_kind: formal_direct_assembly_workflow_v1
+  experiment_name: four_family_library_seed2024_workers4
+  notes:
+    - Four-family 50,000-member virtual library generated with seed 2024 across four workers.
+    - Uses the four family topology profiles defined in family_config.yaml.
+
+direct_assembly:
+  output: output/workers4/candidates_50000_seed2024_workers4.csv
+  family_config_path: family_config.yaml
+  families: [famp, bap, crp, aasp]
+  family_weights: {famp: 1.0, bap: 1.0, crp: 1.0, aasp: 1.0}
+  variants_per_family: 500
+  target_count: 50000
+  num_workers: 4
+  similarity_dedup_min_distance: 0
+  seed: 2024
+  length_band_quotas:
+    - {min_length: 4, max_length: 10, weight: 0.25}
+    - {min_length: 11, max_length: 20, weight: 0.25}
+    - {min_length: 21, max_length: 35, weight: 0.25}
+    - {min_length: 36, max_length: 50, weight: 0.25}
+  family_length_band_quotas: {}
+  natural_residue_min_weight: 0.3
+  library_path: ncaa_library.json
+  export_derivation_stages: false
+  export_prediction_input_outputs: true
+  export_screening_dedup_outputs: false
+  screening_similarity_threshold: 0.90

@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "purpose": "Virtual-library screening threshold protocol calibrated on short-peptide validation data",
+  "ensemble_seeds": [
+    123,
+    2024,
+    3407,
+    42,
+    7
+  ],
+  "minimum_positive_votes": 5,
+  "short_domain": {
+    "minimum_residue_length": 4,
+    "maximum_residue_length": 10,
+    "score": "minimum of the five FP32 logits",
+    "logit_threshold": 7.565745,
+    "validation_set": "short-MIC validation",
+    "validation_samples": 98,
+    "validation_positives": 52,
+    "validation_negatives": 46,
+    "selection_rule": "maximize MCC subject to sensitivity >= 0.80",
+    "sensitivity": 0.885,
+    "specificity": 0.609,
+    "mcc": 0.517,
+    "confusion_matrix": {
+      "tp": 46,
+      "tn": 28,
+      "fp": 18,
+      "fn": 6
+    }
+  },
+  "general_domain": {
+    "minimum_residue_length": 11,
+    "rule": "each seed probability must meet its validation-selected threshold",
+    "seed_probability_thresholds": {
+      "123": 0.93,
+      "2024": 0.93,
+      "3407": 0.94,
+      "42": 0.29,
+      "7": 0.91
+    }
+  }
+}

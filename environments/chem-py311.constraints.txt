@@ -1,0 +1,9 @@
+# Recorded key library versions; partial recipe, not a full lockfile.
+# Tested with PyTorch 2.6.0+cu124; select the appropriate
+# torch index for your HPC driver/CUDA setup. CPU/default wheels differ.
+torch==2.6.0
+chemprop==2.2.1
+lightning==2.5.5
+numpy>=1.24,<2
+pandas>=2.0,<3
+zarr>=2.16,<3

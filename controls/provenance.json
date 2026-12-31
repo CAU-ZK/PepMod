@@ -1,0 +1,157 @@
+{
+  "records": 128700,
+  "test_rows": 5148,
+  "runs": [
+    {
+      "variant": "coconut",
+      "seed": 123,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9300000000000002
+    },
+    {
+      "variant": "coconut",
+      "seed": 2024,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9300000000000002
+    },
+    {
+      "variant": "coconut",
+      "seed": 3407,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9400000000000002
+    },
+    {
+      "variant": "coconut",
+      "seed": 42,
+      "rows": 5148,
+      "validation_selected_threshold": 0.29000000000000004
+    },
+    {
+      "variant": "coconut",
+      "seed": 7,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9100000000000003
+    },
+    {
+      "variant": "chemeleon_official",
+      "seed": 123,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9300000000000002
+    },
+    {
+      "variant": "chemeleon_official",
+      "seed": 2024,
+      "rows": 5148,
+      "validation_selected_threshold": 0.8600000000000002
+    },
+    {
+      "variant": "chemeleon_official",
+      "seed": 3407,
+      "rows": 5148,
+      "validation_selected_threshold": 0.7500000000000002
+    },
+    {
+      "variant": "chemeleon_official",
+      "seed": 42,
+      "rows": 5148,
+      "validation_selected_threshold": 0.6100000000000001
+    },
+    {
+      "variant": "chemeleon_official",
+      "seed": 7,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9300000000000002
+    },
+    {
+      "variant": "ecfp4",
+      "seed": 123,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9100000000000003
+    },
+    {
+      "variant": "ecfp4",
+      "seed": 2024,
+      "rows": 5148,
+      "validation_selected_threshold": 0.09000000000000001
+    },
+    {
+      "variant": "ecfp4",
+      "seed": 3407,
+      "rows": 5148,
+      "validation_selected_threshold": 0.4100000000000001
+    },
+    {
+      "variant": "ecfp4",
+      "seed": 42,
+      "rows": 5148,
+      "validation_selected_threshold": 0.39000000000000007
+    },
+    {
+      "variant": "ecfp4",
+      "seed": 7,
+      "rows": 5148,
+      "validation_selected_threshold": 0.26000000000000006
+    },
+    {
+      "variant": "esm_only",
+      "seed": 123,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9500000000000002
+    },
+    {
+      "variant": "esm_only",
+      "seed": 2024,
+      "rows": 5148,
+      "validation_selected_threshold": 0.8900000000000002
+    },
+    {
+      "variant": "esm_only",
+      "seed": 3407,
+      "rows": 5148,
+      "validation_selected_threshold": 0.8600000000000002
+    },
+    {
+      "variant": "esm_only",
+      "seed": 42,
+      "rows": 5148,
+      "validation_selected_threshold": 0.8600000000000002
+    },
+    {
+      "variant": "esm_only",
+      "seed": 7,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9400000000000002
+    },
+    {
+      "variant": "random_frozen",
+      "seed": 123,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9300000000000002
+    },
+    {
+      "variant": "random_frozen",
+      "seed": 2024,
+      "rows": 5148,
+      "validation_selected_threshold": 0.7800000000000001
+    },
+    {
+      "variant": "random_frozen",
+      "seed": 3407,
+      "rows": 5148,
+      "validation_selected_threshold": 0.8500000000000002
+    },
+    {
+      "variant": "random_frozen",
+      "seed": 42,
+      "rows": 5148,
+      "validation_selected_threshold": 0.9500000000000002
+    },
+    {
+      "variant": "random_frozen",
+      "seed": 7,
+      "rows": 5148,
+      "validation_selected_threshold": 0.4000000000000001
+    }
+  ],
+  "scope": "Held-out test probabilities and validation-selected thresholds across five matched training seeds."
+}
